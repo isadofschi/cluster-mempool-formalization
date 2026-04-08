@@ -1,0 +1,11 @@
+name = "cluster-mempool-formalization"
+version = "0.1.0"
+defaultTargets = ["ClusterMempool"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "a274af57fd3b68064ab1c8d31e3980547e58a656"
+
+[[lean_lib]]
+name = "ClusterMempool"
