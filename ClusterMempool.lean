@@ -9,3 +9,4 @@ import ClusterMempool.Optimality
 import ClusterMempool.SpanningForestLinearization
 import ClusterMempool.FeerateDiagram
 import ClusterMempool.OptimalityDiagram
+import ClusterMempool.SFLCompleteness
